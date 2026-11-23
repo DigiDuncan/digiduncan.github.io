@@ -692,6 +692,8 @@ h2:has(+ .meta) {
   border-radius: var(--border-radius);
   font-weight: bold;
   text-align: center;
+  width: fit-content;
+  margin: auto;
 }
 
 .obscure {
@@ -722,4 +724,22 @@ h2:has(+ .meta) {
   color: #808080;
   outline: 4px solid #808080;
   background-color: #424242;
+}
+
+.nimisin-tags {
+  margin-top: 0.5em;
+}
+
+.nimisin-tag {
+  color: var(--digi-blue);
+  outline: 2px solid var(--digi-blue);
+  background-color: var(--dark-bg-color);
+  padding: 2px;
+  border-radius: var(--border-radius);
+  text-align: center;
+  width: fit-content;
+}
+
+.nimisin-tags .nimisin-tag:not(:last-child) {
+  margin-right: 8px;
 }
