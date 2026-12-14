@@ -673,6 +673,7 @@ h2:has(+ .meta) {
   width: 0%;
   white-space: nowrap;
   padding-right: 0.5em;
+  vertical-align: top;
 }
 
 .nimisin {
