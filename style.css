@@ -743,3 +743,20 @@ h2:has(+ .meta) {
 .nimisin-tags .nimisin-tag:not(:last-child) {
   margin-right: 8px;
 }
+
+table.tag-table {
+  margin-bottom: 0.5em !important;
+  border-collapse: collapse;
+}
+
+.tag-table td, .tag-table th {
+  width: 0%;
+  white-space: nowrap;
+  padding-right: 0.5em;
+  border: 1px solid var(--text-color);
+  padding: 8px 12px;
+}
+
+.tag-table .tag-cell {
+  text-align: right;
+}
