@@ -237,13 +237,20 @@ nav li:has(a):hover a{
 }
 
 main {
-  padding-left: 10%;
-  padding-right: 10%;
+  max-width: 80vw;
+  margin-inline: auto;
+  margin: 0 auto;
+}
+
+main > * {
+  min-width: 0 !important;
+  max-width: 100vw !important;
 }
 
 main div{
   flex-direction: column;
-  flex-wrap: wrap;
+  width: 80vw;
+  max-width: 80vw;
 }
 
 main p:not(:last-child){
@@ -424,10 +431,6 @@ div.error-404 h1{
 
 div.error-404 p{
   font-size: 2em;
-}
-
-main:has(div.error-404) {
-  max-width: 100%
 }
 
 .smaller {
@@ -768,6 +771,10 @@ h2:has(+ .meta) {
 table.tag-table {
   margin-bottom: 0.5em !important;
   border-collapse: collapse;
+  min-width: 0;
+  margin: 0 auto;
+  max-width: 80%;
+  table-layout: fixed;
 }
 
 .tag-table td, .tag-table th {
